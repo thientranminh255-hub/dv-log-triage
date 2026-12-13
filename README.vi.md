@@ -73,7 +73,7 @@ Toàn bộ log là log **tổng hợp**, viết tay để mô phỏng đầu ra 
 | v1 | 13/13 | 5/6 | `parity_fail.log` bị phân loại thành `baud_rate_mismatch` trong 5/5 lần chạy vì từ "mismatch" bị coi là bằng chứng |
 | v2 | 13/13 | 6/6 | Thêm định nghĩa cho từng nhãn và quy tắc bằng chứng trực tiếp |
 
-Mô hình sử dụng: `<tên mô hình>`, đánh giá ngày `<ngày>`.
+Mô hình sử dụng: `gemini-3.5-flash-lite`, đánh giá ngày `2026-12-13`.
 
 Các mô hình khác đã thử trên 5 log đầu: `gemini-3.5-flash-lite`, `gemini-3.8-flash`,
 `gemini-4-hydrogen` đều đạt 5/5.
