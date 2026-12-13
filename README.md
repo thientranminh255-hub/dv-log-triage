@@ -74,7 +74,7 @@ All logs are **synthetic**, written by hand to imitate UVM/SVA output.
 | v1 | 13/13 | 5/6 | `parity_fail.log` was classified as `baud_rate_mismatch` in 5 of 5 runs, because the word "mismatch" was treated as evidence |
 | v2 | 13/13 | 6/6 | Added a definition for each category and a direct-evidence rule |
 
-Model used: `<model name>`, evaluated on `<date>`.
+Model used: `gemini-3.5-flash-lite`, evaluated on `<date>`.
 
 Other models tried on the first 5 logs: `gemini-3.5-flash-lite`, `gemini-3.8-flash`,
 `gemini-4-hydrogen` all reached 5/5.
