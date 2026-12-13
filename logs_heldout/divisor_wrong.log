@@ -1,0 +1,4 @@
+UVM_INFO @ 50ns: env.cfg [CFG] clk=50MHz, divisor=434 (target 115200)
+UVM_INFO @ 60ns: env.rx_cfg [CFG] clk=50MHz, divisor=5208 (target 9600)
+UVM_ERROR @ 2500ns: env.sb [SB] Frame error on received byte, bit timing off
+UVM_ERROR @ 3500ns: env.sb [SB] Data mismatch: exp=0x3C got=0x78

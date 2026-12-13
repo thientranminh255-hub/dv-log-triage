@@ -1,0 +1,15 @@
+{
+  "uart_baud_mismatch.log": "baud_rate_mismatch",
+  "axi_wrong_addr.log": "address_decode_error",
+  "axi_handshake_timeout.log": "handshake_timeout",
+  "sva_fifo_overflow.log": "fifo_overflow",
+  "clean_pass.log": "no_error",
+  "noisy_pass.log": "no_error",
+  "uart_cascade_baud.log": "baud_rate_mismatch",
+  "axi_timeout_then_mismatch.log": "handshake_timeout",
+  "axi_outside_map.log": "address_decode_error",
+  "long_fifo_overflow.log": "fifo_overflow",
+  "x_after_reset.log": "other",
+  "clk_enable_stuck.log": "other",
+  "compile_error.log": "other"
+}

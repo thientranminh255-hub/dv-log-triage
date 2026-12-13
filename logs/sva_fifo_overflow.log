@@ -1,0 +1,3 @@
+UVM_INFO @ 0: uvm_test_top [TEST] Start uart_burst_test
+Error: Assertion a_no_overflow failed at 1200ns: tx_fifo wr_en while full
+UVM_ERROR @ 1200ns: env.sb [SB] Dropped byte, fifo_full=1 count=16

@@ -1,0 +1,3 @@
+UVM_INFO @ 0: uvm_test_top [TEST] Start uart_basic_test
+UVM_ERROR @ 40ns: env.mon [MON] tx_data contains X after reset release
+UVM_ERROR @ 40ns: env.sb [SB] Unknown value on txd, rst_n deasserted at 30ns

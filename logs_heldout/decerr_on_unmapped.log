@@ -1,0 +1,3 @@
+UVM_INFO @ 300ns: env.drv [DRV] READ addr=0x0000_0100
+UVM_ERROR @ 360ns: env.mon [MON] RRESP=DECERR, expected OKAY for addr=0x0000_0100
+UVM_ERROR @ 360ns: env.sb [SB] Address 0x100 is not decoded by any slave register

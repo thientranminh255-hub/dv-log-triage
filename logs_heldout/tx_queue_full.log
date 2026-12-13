@@ -1,0 +1,4 @@
+UVM_INFO @ 0: uvm_test_top [TEST] Start uart_stress_test
+UVM_WARNING @ 1800ns: env.drv [DRV] tx_fifo level=15/16
+Error: Assertion p_fifo_not_full_on_push failed at 1850ns
+UVM_ERROR @ 1850ns: env.sb [SB] Push rejected, 3 bytes lost

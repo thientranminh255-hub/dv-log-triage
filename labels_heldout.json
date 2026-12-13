@@ -1,0 +1,8 @@
+{
+  "read_channel_stall.log": "handshake_timeout",
+  "decerr_on_unmapped.log": "address_decode_error",
+  "divisor_wrong.log": "baud_rate_mismatch",
+  "tx_queue_full.log": "fifo_overflow",
+  "parity_fail.log": "other",
+  "warnings_only_pass.log": "no_error"
+}

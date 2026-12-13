@@ -1,0 +1,5 @@
+UVM_INFO @ 0: uvm_test_top [TEST] Start axi_lite_rw_test
+UVM_INFO @ 200ns: env.drv [DRV] WRITE addr=0x0000_0008 data=0xDEADBEEF
+UVM_INFO @ 400ns: env.drv [DRV] READ addr=0x0000_0008
+UVM_ERROR @ 450ns: env.sb [SB] Mismatch: exp=0xDEADBEEF got=0x00000000 addr=0x0000_000C
+UVM_ERROR @ 450ns: env.sb [SB] Read from wrong register offset

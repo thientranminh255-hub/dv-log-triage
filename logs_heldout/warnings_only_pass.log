@@ -1,0 +1,5 @@
+UVM_INFO @ 0: uvm_test_top [TEST] Start axi_lite_rw_test
+UVM_WARNING @ 20ns: env [CFG] Seed not specified, using default
+UVM_WARNING @ 7000ns: env.cov [COV] Functional coverage 78%
+UVM_INFO @ 8000ns: env.sb [SB] 24/24 transactions matched
+UVM_INFO @ 8000ns: uvm_test_top [TEST] TEST PASSED

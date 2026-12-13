@@ -1,0 +1,5 @@
+UVM_INFO @ 0: uvm_test_top [TEST] Start uart_basic_test
+UVM_INFO @ 100ns: env.drv [DRV] Send byte 0x55 baud=115200
+UVM_INFO @ 8700ns: env.mon [MON] Sample byte 0x55 baud=9600
+UVM_ERROR @ 8700ns: env.sb [SB] Mismatch: exp=0x55 got=0xAA
+UVM_INFO @ 9000ns: uvm_test_top [TEST] Test finished

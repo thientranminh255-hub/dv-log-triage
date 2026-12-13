@@ -1,0 +1,43 @@
+UVM_INFO @ 0: uvm_test_top [TEST] Start uart_burst_test
+UVM_INFO @ 100ns: env.drv [DRV] Send byte 0x00
+UVM_INFO @ 150ns: env.drv [DRV] Send byte 0x01
+UVM_INFO @ 200ns: env.drv [DRV] Send byte 0x02
+UVM_INFO @ 250ns: env.drv [DRV] Send byte 0x03
+UVM_INFO @ 300ns: env.drv [DRV] Send byte 0x04
+UVM_INFO @ 350ns: env.drv [DRV] Send byte 0x05
+UVM_INFO @ 400ns: env.drv [DRV] Send byte 0x06
+UVM_INFO @ 450ns: env.drv [DRV] Send byte 0x07
+UVM_INFO @ 500ns: env.drv [DRV] Send byte 0x08
+UVM_INFO @ 550ns: env.drv [DRV] Send byte 0x09
+UVM_INFO @ 600ns: env.drv [DRV] Send byte 0x0A
+UVM_INFO @ 650ns: env.drv [DRV] Send byte 0x0B
+UVM_INFO @ 700ns: env.drv [DRV] Send byte 0x0C
+UVM_INFO @ 750ns: env.drv [DRV] Send byte 0x0D
+UVM_INFO @ 800ns: env.drv [DRV] Send byte 0x0E
+UVM_INFO @ 850ns: env.drv [DRV] Send byte 0x0F
+UVM_INFO @ 900ns: env.drv [DRV] Send byte 0x10
+UVM_INFO @ 950ns: env.drv [DRV] Send byte 0x11
+UVM_INFO @ 1000ns: env.drv [DRV] Send byte 0x12
+UVM_INFO @ 1050ns: env.drv [DRV] Send byte 0x13
+UVM_INFO @ 1100ns: env.drv [DRV] Send byte 0x14
+UVM_INFO @ 1150ns: env.drv [DRV] Send byte 0x15
+UVM_INFO @ 1200ns: env.drv [DRV] Send byte 0x16
+UVM_INFO @ 1250ns: env.drv [DRV] Send byte 0x17
+UVM_INFO @ 1300ns: env.drv [DRV] Send byte 0x18
+UVM_INFO @ 1350ns: env.drv [DRV] Send byte 0x19
+UVM_INFO @ 1400ns: env.drv [DRV] Send byte 0x1A
+UVM_INFO @ 1450ns: env.drv [DRV] Send byte 0x1B
+UVM_INFO @ 1500ns: env.drv [DRV] Send byte 0x1C
+UVM_INFO @ 1550ns: env.drv [DRV] Send byte 0x1D
+UVM_INFO @ 1600ns: env.drv [DRV] Send byte 0x1E
+UVM_INFO @ 1650ns: env.drv [DRV] Send byte 0x1F
+UVM_INFO @ 1700ns: env.drv [DRV] Send byte 0x20
+UVM_INFO @ 1750ns: env.drv [DRV] Send byte 0x21
+UVM_INFO @ 1800ns: env.drv [DRV] Send byte 0x22
+UVM_INFO @ 1850ns: env.drv [DRV] Send byte 0x23
+UVM_INFO @ 1900ns: env.drv [DRV] Send byte 0x24
+UVM_INFO @ 1950ns: env.drv [DRV] Send byte 0x25
+UVM_INFO @ 2000ns: env.drv [DRV] Send byte 0x26
+UVM_INFO @ 2050ns: env.drv [DRV] Send byte 0x27
+Error: Assertion a_no_overflow failed at 2300ns: tx_fifo wr_en while full
+UVM_ERROR @ 2300ns: env.sb [SB] Dropped byte 0x2A, fifo_full=1

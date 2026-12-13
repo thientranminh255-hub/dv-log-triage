@@ -1,0 +1,6 @@
+Error-[SE] Syntax error
+  Following verilog source has syntax error :
+  "uart_tx.sv", 57: token is ';'
+  Expecting 'endcase' before ';'
+1 error
+CPU time: 0.2 seconds to compile

@@ -1,0 +1,4 @@
+UVM_INFO @ 0: uvm_test_top [TEST] Start axi_lite_wr_test
+UVM_INFO @ 300ns: env.drv [DRV] AWVALID=1 WVALID=1
+UVM_ERROR @ 5300ns: env.drv [DRV] Timeout waiting for AWREADY
+UVM_FATAL @ 5300ns: uvm_test_top [TEST] Simulation aborted: handshake deadlock

@@ -1,0 +1,4 @@
+UVM_INFO @ 200ns: env.drv [DRV] WRITE addr=0x04 data=0x1234 AWVALID=1 WVALID=1
+UVM_ERROR @ 5200ns: env.drv [DRV] Timeout waiting for WREADY
+UVM_INFO @ 5300ns: env.drv [DRV] READ addr=0x04
+UVM_ERROR @ 5400ns: env.sb [SB] Mismatch: exp=0x1234 got=0x0000

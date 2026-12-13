@@ -1,0 +1,5 @@
+UVM_INFO @ 0: uvm_test_top [TEST] Start uart_basic_test
+UVM_WARNING @ 10ns: env [CFG] Using deprecated config API
+UVM_WARNING @ 500ns: env.cov [COV] Coverage below target: 82% < 90%
+UVM_INFO @ 9000ns: env.sb [SB] All 32 bytes matched
+UVM_INFO @ 9000ns: uvm_test_top [TEST] TEST PASSED

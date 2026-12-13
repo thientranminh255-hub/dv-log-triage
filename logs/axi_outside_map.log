@@ -1,0 +1,3 @@
+UVM_INFO @ 200ns: env.drv [DRV] WRITE addr=0x0000_0040 data=0xFF
+UVM_ERROR @ 260ns: env.mon [MON] BRESP=SLVERR exp=OKAY addr=0x0000_0040
+UVM_ERROR @ 260ns: env.sb [SB] Access outside register map (valid range 0x00-0x1C)

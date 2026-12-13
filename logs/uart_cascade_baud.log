@@ -1,0 +1,6 @@
+UVM_INFO @ 100ns: env.drv [DRV] Config baud=115200
+UVM_INFO @ 100ns: env.mon [MON] Config baud=57600
+UVM_ERROR @ 3000ns: env.sb [SB] Mismatch byte 0: exp=0x41 got=0x82
+UVM_ERROR @ 4000ns: env.sb [SB] Mismatch byte 1: exp=0x42 got=0x84
+UVM_ERROR @ 5000ns: env.sb [SB] Mismatch byte 2: exp=0x43 got=0x86
+UVM_FATAL @ 5000ns: uvm_test_top [TEST] Too many scoreboard errors

@@ -1,0 +1,3 @@
+UVM_INFO @ 150ns: env.drv [DRV] READ addr=0x08 ARVALID=1
+UVM_ERROR @ 4150ns: env.drv [DRV] ARREADY not asserted within 4000ns
+UVM_FATAL @ 4150ns: uvm_test_top [TEST] Read channel stalled, aborting
